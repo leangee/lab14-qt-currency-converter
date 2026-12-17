@@ -5,6 +5,7 @@
 #include <QLabel>
 #include <QTextEdit>
 #include <QTableWidget>
+#include <QHeaderView>
 #include <QPushButton>
 #include <QVBoxLayout>
 #include <QHBoxLayout>
