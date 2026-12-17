@@ -6,6 +6,8 @@
 #include <QXmlStreamReader>
 #include <QXmlStreamWriter>
 #include <QTextStream>
+#include <QLocale>
+#include <QJsonParseError>
 #include <QElapsedTimer>
 #include <QLocale>
 static void setError(QString *e,const QString &s){if(e)*e=s;}
